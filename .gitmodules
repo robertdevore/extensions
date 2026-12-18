@@ -2894,6 +2894,10 @@
 	path = extensions/kubesong
 	url = https://github.com/helgelol/kubesong-zed-theme.git
 
+[submodule "extensions/kujo-icons"]
+	path = extensions/kujo-icons
+	url = https://github.com/kujolang/kujo-icons.git
+
 [submodule "extensions/kulala-http"]
 	path = extensions/kulala-http
 	url = https://github.com/HusuSama/zed-kulala-http.git
